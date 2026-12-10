@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FaceKey beta: unlock your Mac with your iPhone's Face ID</title>
+<meta name="description" content="Approve your Mac's password prompts, sudo and lock screen with Face ID on your iPhone. Free public beta.">
+<style>
+  :root { color-scheme: dark; --bg:#0f172a; --card:#162033; --line:#24314a; --text:#e2e8f0; --muted:#94a3b8; --green:#10b981; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--text); }
+  main { max-width: 720px; margin: 0 auto; padding: 64px 22px 80px; }
+  h1 { font-size: clamp(34px, 6vw, 48px); line-height: 1.08; margin: 0 0 14px; letter-spacing: -0.02em; }
+  .lede { font-size: 20px; color: var(--muted); margin: 0 0 32px; max-width: 34em; }
+  .get { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 0 0 40px; }
+  @media (max-width: 560px) { .get { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+  .card h2 { font-size: 17px; margin: 0 0 4px; }
+  .card p { margin: 0 0 16px; color: var(--muted); font-size: 15px; }
+  .btn { display: inline-block; background: var(--green); color: #04130d; font-weight: 600; text-decoration: none;
+         padding: 11px 18px; border-radius: 999px; }
+  .btn:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+  h3 { font-size: 21px; margin: 36px 0 10px; }
+  ol, ul { padding-left: 22px; } li { margin: 6px 0; }
+  .note { color: var(--muted); font-size: 15px; }
+  a { color: #34d399; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Unlock your Mac with your iPhone's Face ID.</h1>
+<p class="lede">When your Mac asks for your password (lock screen, sudo, admin prompts), your iPhone gets a notification. Look at it, and you're in. Your password always keeps working.</p>
+
+<div class="get">
+  <div class="card">
+    <h2>1. On your Mac</h2>
+    <p>macOS 26 or later. Notarized by Apple.</p>
+    <a class="btn" href="FaceKey-beta.dmg" download>Download for Mac</a>
+  </div>
+  <div class="card">
+    <h2>2. On your iPhone</h2>
+    <p>iOS 26 or later, with Face ID. Through TestFlight.</p>
+    <a class="btn" href="https://testflight.apple.com/join/G4km8cnE">Join the iPhone beta</a>
+  </div>
+</div>
+
+<h3>Set it up</h3>
+<ol>
+  <li>Open FaceKey-beta.dmg, drag FaceKey into Applications and open it. A lock appears in the menu bar. Allow Bluetooth.</li>
+  <li>On your iPhone, open FaceKey and allow notifications.</li>
+  <li>Mac: click the lock &gt; Pair iPhone. Type the 6-digit code on the phone.</li>
+  <li>Mac: lock &gt; Test Face ID unlock, and approve on the phone.</li>
+  <li>Mac: lock &gt; Setup... and turn on what you want: Terminal sudo, admin prompts, the lock screen.</li>
+</ol>
+
+<h3>Good to know</h3>
+<ul>
+  <li>If your phone isn't nearby, declines or doesn't answer, you get the normal password box.</li>
+  <li>Privacy switches like Full Disk Access, Users &amp; Groups and the first login after a restart always need your real password. For boxes like those, turn on password fill on the phone: it types your login password for you after Face ID.</li>
+  <li>To undo everything: lock &gt; Setup... &gt; Remove everything from this Mac, then delete the app.</li>
+  <li>This is a beta. Send feedback with a screenshot on the iPhone, or from the TestFlight app.</li>
+</ul>
+
+<footer>
+  <a href="privacy/">Privacy policy</a> · Everything stays between your iPhone and your Mac, over Bluetooth. No account, no server.
+</footer>
+</main>
+</body>
+</html>

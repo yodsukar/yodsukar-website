@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FaceKey Privacy Policy</title>
+<meta name="description" content="How FaceKey handles your data: it stays between your iPhone and your Mac.">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+         max-width: 680px; margin: 0 auto; padding: 48px 22px 80px; color: #0f172a; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #e2e8f0; background: #0f172a; } a { color: #34d399; } }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 6px; }
+  h2 { font-size: 21px; margin: 36px 0 8px; }
+  .date { opacity: .65; margin: 0 0 28px; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: #047857; }
+</style>
+</head>
+<body>
+<h1>FaceKey Privacy Policy</h1>
+<p class="date">Last updated December 10, 2026</p>
+
+<p>FaceKey lets you approve password prompts on your Mac with Face ID on your iPhone. The short version: <strong>everything stays between your iPhone and your Mac, over Bluetooth. FaceKey has no server and no account, and we never see, collect, sell or share your data.</strong></p>
+
+<h2>On your iPhone</h2>
+<ul>
+  <li>A signing key made in your iPhone's Secure Enclave when you pair. It never leaves the phone and can only be used after Face ID.</li>
+  <li>The names and IDs of the computers you paired.</li>
+  <li>Only if you turn on password fill: your Mac login password, in the iPhone keychain, on this device only and locked to your current Face ID. It is never synced to iCloud.</li>
+</ul>
+<p>FaceKey never sees your face. Face ID is handled by iOS, which only tells the app whether it matched.</p>
+
+<h2>On your Mac</h2>
+<ul>
+  <li>Your iPhone's public key, which can check an approval but can't create one, with a second copy that only the system can change. Plus a random ID for the Mac.</li>
+  <li>A short log of requests: which kind of prompt asked, and whether it was approved. Never passwords.</li>
+  <li>If you use Setup, the macOS sign-in rules FaceKey changed, saved so "Remove everything" can put them back.</li>
+</ul>
+<p>Your Mac password is never stored on the Mac by FaceKey.</p>
+
+<h2>Between your devices</h2>
+<p>Requests and approvals travel directly over Bluetooth between your iPhone and your Mac. With password fill, the password is encrypted for that one request with a fresh key, checked by the Mac to be your real login password, typed into the box you chose, and then forgotten. Nothing goes over the internet.</p>
+
+<h2>Analytics and ads</h2>
+<p>FaceKey has no ads, no analytics, no tracking and no third-party SDKs. If you test it through TestFlight and choose to send feedback or crash reports, Apple delivers those to the developer under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+
+<h2>Deleting your data</h2>
+<p>On the Mac: FaceKey menu &gt; Setup... &gt; Remove everything from this Mac, then delete the app. On the iPhone: unpair your computers, or delete the app.</p>
+
+<h2>Children</h2>
+<p>FaceKey isn't directed at children under 13.</p>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, the new version will be posted here with a new date. Questions: <a href="mailto:rich.yodsukar@gmail.com">rich.yodsukar@gmail.com</a>.</p>
+</body>
+</html>
